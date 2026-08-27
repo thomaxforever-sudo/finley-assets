@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 500 500" width="100%" height="100%">
+  <!-- Fond carré arrondi vert foncé -->
+  <rect width="500" height="500" rx="100" fill="#0D2818"/>
+
+  <!-- Badge / Pièce centrale -->
+  <circle cx="250" cy="200" r="100" fill="#165B33"/>
+  
+  <!-- Lettre K stylisée en flèches de cashback -->
+  <path d="M 210 140 L 210 260 M 210 200 L 280 140 M 210 200 L 280 260" stroke="#00E676" stroke-width="28" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+  
+  <!-- Accent pièce dorée -->
+  <circle cx="295" cy="180" r="16" fill="#FFD700"/>
+
+  <!-- Typographie KashBack App -->
+  <text x="250" y="370" font-family="System-UI, -apple-system, sans-serif" font-weight="900" font-size="40" fill="#FFFFFF" text-anchor="middle" letter-spacing="2">
+    KASH<tspan fill="#00E676">BACK</tspan>
+  </text>
+  <text x="250" y="410" font-family="System-UI, -apple-system, sans-serif" font-weight="700" font-size="16" fill="#80E6B1" text-anchor="middle" letter-spacing="6">
+    APP
+  </text>
+</svg>

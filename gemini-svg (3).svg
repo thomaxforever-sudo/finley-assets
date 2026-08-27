@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 500 500" width="100%" height="100%">
+  <!-- Fond Blanc -->
+  <rect width="500" height="500" fill="#FFFFFF"/>
+  
+  <defs>
+    <!-- Dégradé Bleu Confiance -> Vert Émeraude Malin -->
+    <linearGradient id="assurGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0284C7"/>
+      <stop offset="100%" stop-color="#10B981"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Icône Centrale -->
+  <g transform="translate(0, -10)">
+    <!-- Badge carré arrondi -->
+    <rect x="165" y="80" width="170" height="170" rx="44" fill="url(#assurGrad)"/>
+    
+    <!-- Bouclier de Protection -->
+    <path d="M 250 120 C 285 120 295 130 295 152 C 295 185 250 210 250 210 C 250 210 205 185 205 152 C 205 130 215 120 250 120 Z" fill="none" stroke="#FFFFFF" stroke-width="9" stroke-linejoin="round"/>
+    
+    <!-- Valide / Checkmark Intérieur -->
+    <path d="M 230 162 L 244 176 L 272 148" stroke="#FFFFFF" stroke-width="9" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+  </g>
+
+  <!-- Typographie -->
+  <g text-anchor="middle">
+    <text x="250" y="325" font-family="'Segoe UI', -apple-system, Roboto, sans-serif" font-weight="900" font-size="36" fill="#0F172A" letter-spacing="1">
+      ASSUR'<tspan fill="#10B981">MALIN</tspan>
+    </text>
+    <text x="250" y="365" font-family="'Segoe UI', -apple-system, Roboto, sans-serif" font-weight="700" font-size="13" fill="#64748B" letter-spacing="4">
+      ASSURANCE &amp; PROTECTION
+    </text>
+  </g>
+</svg>
